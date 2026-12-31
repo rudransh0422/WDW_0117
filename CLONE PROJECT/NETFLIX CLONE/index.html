@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Netflix Clone</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="logo">NETFLIX</div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#tv">TV Shows</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#popular">New & Popular</a></li>
+                <li><a href="#mylist">My List</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bell"></i>
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="series-label">
+                <span>N</span> SERIES
+            </p>
+
+            <h1>STRANGER THINGS</h1>
+
+            <h3>Watch Season 4 Now</h3>
+
+            <p class="description">
+                When a young boy vanishes, a small town uncovers
+                a mystery involving secret experiments, terrifying
+                supernatural forces and one strange little girl.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                    Play
+                </button>
+
+                <button class="info-btn">
+                    <i class="fa-solid fa-circle-info"></i>
+                    More Info
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRENDING SECTION -->
+    <section class="movie-section" id="popular">
+
+        <h2>Trending Now</h2>
+
+        <div class="movie-container">
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg"
+                alt="Oppenheimer">
+                <p>Oppenheimer</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+                alt="Barbie">
+                <p>Barbie</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/kQs6keheMwCxJxrzV83VUwFtHkB.jpg"
+                alt="John Wick">
+                <p>John Wick</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg"
+                alt="The Batman">
+                <p>The Batman</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg"
+                alt="Spider-Man">
+                <p>Spider-Man</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/nnUQqlVZeEGuCRx8SaoCU4XVHJN.jpg"
+                alt="Avatar">
+                <p>Avatar</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NETFLIX ORIGINALS -->
+    <section class="movie-section" id="tv">
+
+        <h2>Netflix Originals</h2>
+
+        <div class="movie-container">
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/7OoH3xgW0Z6n7j0s1j7c6g5YV5M.jpg"
+                alt="Stranger Things">
+                <p>Stranger Things</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg"
+                alt="Money Heist">
+                <p>Money Heist</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/34FaY8qpjBAVysSfrJ1l7nrAQaD.jpg"
+                alt="Wednesday">
+                <p>Wednesday</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg"
+                alt="Dark">
+                <p>Dark</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/2E1x1qcHqGZcYuYi4PzV6c8f7Q.jpg"
+                alt="The Witcher">
+                <p>The Witcher</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/7WUHnWGx5OO145IRxPDUkQSh4C7.jpg"
+                alt="Squid Game">
+                <p>Squid Game</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ACTION MOVIES -->
+    <section class="movie-section" id="movies">
+
+        <h2>Action Movies</h2>
+
+        <div class="movie-container">
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/1XDDXPXGiI8id7MrUxK36ke7gkX.jpg"
+                alt="Kung Fu Panda 4">
+                <p>Kung Fu Panda 4</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+                alt="The Dark Knight">
+                <p>The Dark Knight</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+                alt="Spider-Man Across the Spider-Verse">
+                <p>Spider-Man</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg"
+                alt="Deadpool and Wolverine">
+                <p>Deadpool</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg"
+                alt="Oppenheimer">
+                <p>Oppenheimer</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg"
+                alt="Transformers">
+                <p>Transformers</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="social-icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-twitter"></i>
+        </div>
+
+        <p>Questions? Contact us.</p>
+
+        <p>Netflix Clone | Created using HTML and CSS</p>
+
+        <p class="copyright">
+            © 2026 Netflix Clone. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
