@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase Website</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #343a40;
+            padding: 15px 25px;
+            color: white;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Navigation Links */
+        .nav-links {
+            display: flex;
+            gap: 22px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+        }
+
+        .nav-links a:hover {
+            color: orange;
+        }
+
+        /* Icons */
+        .nav-links i {
+            margin-right: 5px;
+        }
+
+        /* Cart and Login */
+        .nav-buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-buttons a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            padding: 20px;
+        }
+
+        .welcome h2 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .welcome p {
+            font-size: 14px;
+            color: gray;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <!-- Logo -->
+        <div class="logo">
+            <i class="fas fa-shopping-bag"></i>
+            ShopEase
+        </div>
+
+        <!-- Menu -->
+        <ul class="nav-links">
+
+            <li><a href="#">
+                <i class="fas fa-home"></i>Home
+            </a></li>
+
+            <li><a href="#">
+                <i class="fas fa-box"></i>Products
+            </a></li>
+
+            <li><a href="#">
+                <i class="fas fa-th-large"></i>Categories
+            </a></li>
+
+            <li><a href="#">
+                <i class="fas fa-tags"></i>Deals
+            </a></li>
+
+            <li><a href="#">
+                <i class="fas fa-envelope"></i>Contact
+            </a></li>
+
+        </ul>
+
+        <!-- Cart and Login -->
+        <div class="nav-buttons">
+
+            <a href="#">
+                <i class="fas fa-shopping-cart"></i> Cart
+            </a>
+
+            <a href="#">
+                <i class="fas fa-user"></i> Login
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+
+        <h2>Welcome to ShopEase!</h2>
+
+        <p>
+            Your one-stop destination for all shopping needs.
+        </p>
+
+    </section>
+
+</body>
+</html>
